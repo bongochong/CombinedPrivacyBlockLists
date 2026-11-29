@@ -53,10 +53,6 @@ deny from 4.26.236.253/32
 deny from 4.26.237.126/32
 deny from 4.26.242.125/32
 deny from 4.26.244.125/32
-deny from 4.71.22.102/31
-deny from 4.71.22.104/29
-deny from 4.71.22.112/30
-deny from 4.71.22.116/32
 deny from 4.78.20.11/32
 deny from 4.78.243.21/32
 deny from 4.78.243.22/32
