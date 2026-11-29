@@ -1,6 +1,6 @@
 [Adblock Plus 2.0]
 ! Title: Mostly Cosmetic CPBL Filters for ABP & uBO
-! Updated: Sat Oct  3 10:01:29 PM UTC 2026
+! Updated: Sun Nov 29 06:39:51 PM UTC 2026
 ! Expires: 7 Days
 ! License: http://www.wtfpl.net/txt/copying
 ! Homepage: https://git.io/JTTLB
@@ -178,6 +178,7 @@ hackintosh.zone###some_ad_block_key_inner
 hexmos.com###lr-launch-banner
 hpanel.hostinger.com##.ai-agents-websites-capsule
 hpanel.hostinger.com##.business-section-row-domain-label__strip-content
+hpanel.hostinger.com##.business-uplift-offer-strip
 hpanel.hostinger.com##.crosssell-container
 hpanel.hostinger.com##.domain-management-checklist
 hpanel.hostinger.com##.feature-pricing
@@ -190,10 +191,12 @@ hpanel.hostinger.com##.h-mb-32.black-friday-banner
 hpanel.hostinger.com##.h-popup
 hpanel.hostinger.com##.h-toast-notification
 hpanel.hostinger.com##.h-toast-stack
+hpanel.hostinger.com##.header__sale--black-friday.header__sale.sales-engine-black-friday-banner
 hpanel.hostinger.com##.hero-banner--dismissable.hero-banner
 hpanel.hostinger.com##.hero-banner__image
 hpanel.hostinger.com##.hero-chat-box
 hpanel.hostinger.com##.home-banner-tile
+hpanel.hostinger.com##.home-checklist
 hpanel.hostinger.com##.home-free-claim-section
 hpanel.hostinger.com##.home-page-nudges
 hpanel.hostinger.com##.horizons-banner
@@ -202,6 +205,7 @@ hpanel.hostinger.com##.hot-spot
 hpanel.hostinger.com##.os-articles
 hpanel.hostinger.com##.protect-brand-banner
 hpanel.hostinger.com##.reach-installation
+hpanel.hostinger.com##.sales-engine-black-friday-slide
 hpanel.hostinger.com##.try-horizons__banner
 hpanel.hostinger.com##.website-notification-row--upgrade-upsell.h-notification-row--primary.h-notification-row
 hpanel.hostinger.com##.website-type-banner--dismissable
@@ -226,6 +230,8 @@ indeed.com##.jobalert-white.jobalert-create-wrapper
 independent.co.uk##.video-sticky-video
 indiatimes.com##.react-draggable-dragged
 iptorrents.com###btv-affiliate-banner
+iptorrents.com##div.tmS > [href="/donate.php"]
+iptorrents.com##.ipt-live
 joinhoney.com##[class*="cookieConsentBanner"]
 juicedb.com##.nicotine-warning
 just-watch.club##.show.fade.modal-backdrop
@@ -356,6 +362,7 @@ reddit.com##xpromo-app-selector
 reddit.com##xpromo-new-app-selector
 reuters.com##[class*="article-prompt"]
 sass-lang.com##.sl-c-alert--info.sl-c-alert
+sefaria.org##lc-chatbot
 signin.att.com###smartBannerModal
 signin.att.com##.bg-rgba-black-85.block.fadein.fixed.height-full.left.modal-backdrop.modal-z-4.top.width-full.fade.show
 signin.att.com##.smart-banner-modal
