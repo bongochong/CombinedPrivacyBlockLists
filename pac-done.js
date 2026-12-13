@@ -1,4 +1,4 @@
-// **** Sun Nov 29 06:52:30 PM UTC 2026
+// **** Sun Dec 13 03:41:22 PM UTC 2026
 function FindProxyForURL(url, host) {
    if (
 shExpMatch(host, "*.00689.net") ||
@@ -11,6 +11,7 @@ shExpMatch(host, "*.0532a9.r.axf8.net") ||
 shExpMatch(host, "*.064bdf.r.axf8.net") ||
 shExpMatch(host, "*.0d7292.r.axf8.net") ||
 shExpMatch(host, "*.0f36f3.r.axf8.net") ||
+shExpMatch(host, "*.1-1ads.com") ||
 shExpMatch(host, "*.1.ofsnetwork.com") ||
 shExpMatch(host, "*.100webads.com") ||
 shExpMatch(host, "*.1018d7.r.axf8.net") ||
@@ -186,6 +187,7 @@ shExpMatch(host, "*.a.evo.co.uk") ||
 shExpMatch(host, "*.a.fandango.com") ||
 shExpMatch(host, "*.a.farlex.com") ||
 shExpMatch(host, "*.a.fox.com") ||
+shExpMatch(host, "*.a.gdfsnt.com") ||
 shExpMatch(host, "*.a.goember.com") ||
 shExpMatch(host, "*.a.gsmarena.com") ||
 shExpMatch(host, "*.a.heavy-r.com") ||
@@ -1369,6 +1371,7 @@ shExpMatch(host, "*.ads.hearstmags.com") ||
 shExpMatch(host, "*.ads.heartlight.org") ||
 shExpMatch(host, "*.ads.hexun.com") ||
 shExpMatch(host, "*.ads.heytapmobi.com") ||
+shExpMatch(host, "*.ads.heyzap.com") ||
 shExpMatch(host, "*.ads.hideyourarms.com") ||
 shExpMatch(host, "*.ads.highdefdigest.com") ||
 shExpMatch(host, "*.ads.hobyto.com") ||
@@ -2201,6 +2204,7 @@ shExpMatch(host, "*.advnt.com") ||
 shExpMatch(host, "*.advombat.ru") ||
 shExpMatch(host, "*.advs.adgorithms.com") ||
 shExpMatch(host, "*.advshield.goforandroid.com") ||
+shExpMatch(host, "*.adwangmail.com") ||
 shExpMatch(host, "*.adwareremovergold.com") ||
 shExpMatch(host, "*.adwarespy.com") ||
 shExpMatch(host, "*.adwebone.com") ||
@@ -2358,6 +2362,7 @@ shExpMatch(host, "*.agnes.scloud.lfengmobile.com") ||
 shExpMatch(host, "*.agreeablearch.com") ||
 shExpMatch(host, "*.agreeablestew.com") ||
 shExpMatch(host, "*.agreeabletouch.com") ||
+shExpMatch(host, "*.agt.p.360.cn") ||
 shExpMatch(host, "*.ah-ha.com") ||
 shExpMatch(host, "*.ahalogy.com") ||
 shExpMatch(host, "*.aheadday.com") ||
@@ -2477,7 +2482,6 @@ shExpMatch(host, "*.amdcopen.m.taobao.com") ||
 shExpMatch(host, "*.americanairlines.demdex.net") ||
 shExpMatch(host, "*.americash.com") ||
 shExpMatch(host, "*.amethystzenith.com") ||
-shExpMatch(host, "*.amidsttruly.com") ||
 shExpMatch(host, "*.amillionads.com") ||
 shExpMatch(host, "*.amoad.com") ||
 shExpMatch(host, "*.amobee.com") ||
@@ -2567,6 +2571,7 @@ shExpMatch(host, "*.analytics.dns-shop.ru") ||
 shExpMatch(host, "*.analytics.edgekey.net") ||
 shExpMatch(host, "*.analytics.enjoymobiserver.com") ||
 shExpMatch(host, "*.analytics.ext.go-tellm.com") ||
+shExpMatch(host, "*.analytics.falais.com") ||
 shExpMatch(host, "*.analytics.ff.avast.com") ||
 shExpMatch(host, "*.analytics.fosrv.com") ||
 shExpMatch(host, "*.analytics.fuckingawesome.com") ||
@@ -3570,6 +3575,7 @@ shExpMatch(host, "*.bi-tracker-global.rivergame.net") ||
 shExpMatch(host, "*.bi.manhuaren.com") ||
 shExpMatch(host, "*.bi.yeshen.com") ||
 shExpMatch(host, "*.bid.adview.cn") ||
+shExpMatch(host, "*.bid.buluken.com") ||
 shExpMatch(host, "*.bid.ctv.house") ||
 shExpMatch(host, "*.bidbarrel.cbsnews.com") ||
 shExpMatch(host, "*.bidclix.com") ||
@@ -4128,7 +4134,6 @@ shExpMatch(host, "*.cbola-logging-1-t3.us-east-1.elasticbeanstalk.com") ||
 shExpMatch(host, "*.cbproads.com") ||
 shExpMatch(host, "*.cbsi.demdex.net") ||
 shExpMatch(host, "*.cbx.net") ||
-shExpMatch(host, "*.cbzxy.com") ||
 shExpMatch(host, "*.cc.iwon.com") ||
 shExpMatch(host, "*.cc.lbesec.com") ||
 shExpMatch(host, "*.cc.swiftype.com") ||
@@ -4461,6 +4466,7 @@ shExpMatch(host, "*.clarity.ms") ||
 shExpMatch(host, "*.clashmobile.com") ||
 shExpMatch(host, "*.class-act-clicks.com") ||
 shExpMatch(host, "*.classifieds1000.com") ||
+shExpMatch(host, "*.classify-app-in.allawnos.com") ||
 shExpMatch(host, "*.clck.ru") ||
 shExpMatch(host, "*.cleanhaircut.com") ||
 shExpMatch(host, "*.clear-request.com") ||
@@ -4883,6 +4889,7 @@ shExpMatch(host, "*.content.ad") ||
 shExpMatch(host, "*.content.ad2iction.com") ||
 shExpMatch(host, "*.content.adacado.com") ||
 shExpMatch(host, "*.content.adspynet.com") ||
+shExpMatch(host, "*.content.integral-marketing.com") ||
 shExpMatch(host, "*.content.linkoffers.net") ||
 shExpMatch(host, "*.content.maropost.com") ||
 shExpMatch(host, "*.content.mkt51.net") ||
@@ -5514,7 +5521,6 @@ shExpMatch(host, "*.dialerporn.com") ||
 shExpMatch(host, "*.dianomi.com") ||
 shExpMatch(host, "*.dianomioffers.co.uk") ||
 shExpMatch(host, "*.dicarlotrack.com") ||
-shExpMatch(host, "*.dicecandies.com") ||
 shExpMatch(host, "*.dickssportinggoods.demdex.net") ||
 shExpMatch(host, "*.did.ijinshan.com") ||
 shExpMatch(host, "*.didtal.com") ||
@@ -5688,7 +5694,6 @@ shExpMatch(host, "*.dramaticcondition.com") ||
 shExpMatch(host, "*.dramaticdirection.com") ||
 shExpMatch(host, "*.drawbrid.ge") ||
 shExpMatch(host, "*.drawservant.com") ||
-shExpMatch(host, "*.drbbzzs.xyz") ||
 shExpMatch(host, "*.dreamad.org") ||
 shExpMatch(host, "*.dreamycanyon.com") ||
 shExpMatch(host, "*.dressexpansion.com") ||
@@ -5890,7 +5895,6 @@ shExpMatch(host, "*.elderlytown.com") ||
 shExpMatch(host, "*.electosake.com") ||
 shExpMatch(host, "*.electroweb.be") ||
 shExpMatch(host, "*.elegantboulevard.com") ||
-shExpMatch(host, "*.elephantdata.net") ||
 shExpMatch(host, "*.elephantqueue.com") ||
 shExpMatch(host, "*.eligibility.wootric.com") ||
 shExpMatch(host, "*.elincha.com") ||
@@ -5973,6 +5977,7 @@ shExpMatch(host, "*.engagement.inmarket.com") ||
 shExpMatch(host, "*.engageya.com") ||
 shExpMatch(host, "*.engine.adspynet.com") ||
 shExpMatch(host, "*.engine.awaps.net") ||
+shExpMatch(host, "*.engine.espace.netavenir.com") ||
 shExpMatch(host, "*.engine.nectarads.com") ||
 shExpMatch(host, "*.engine.spoutable.com") ||
 shExpMatch(host, "*.engine.trklnks.com") ||
@@ -6316,6 +6321,7 @@ shExpMatch(host, "*.fastdownload10.com") ||
 shExpMatch(host, "*.fastenfather.com") ||
 shExpMatch(host, "*.fasterfineart.com") ||
 shExpMatch(host, "*.fasterjson.com") ||
+shExpMatch(host, "*.fastertrain.com") ||
 shExpMatch(host, "*.fastg8.pool.iponweb.net") ||
 shExpMatch(host, "*.fastly-insights.com") ||
 shExpMatch(host, "*.fastnclick.com") ||
@@ -6661,10 +6667,10 @@ shExpMatch(host, "*.fwcdn2.com") ||
 shExpMatch(host, "*.fwmrm.net") ||
 shExpMatch(host, "*.fxclix.com") ||
 shExpMatch(host, "*.fxinvestigate.com") ||
-shExpMatch(host, "*.fxlcvd.icu") ||
 shExpMatch(host, "*.fxltsbl.com") ||
 shExpMatch(host, "*.fxstyle.net") ||
 shExpMatch(host, "*.fyber.com") ||
+shExpMatch(host, "*.fyc.heyzap.com") ||
 shExpMatch(host, "*.g-pixel.invitemedia.com") ||
 shExpMatch(host, "*.g.analytics.versa-ai.com") ||
 shExpMatch(host, "*.g.c.appier.net") ||
@@ -6736,7 +6742,6 @@ shExpMatch(host, "*.gdyn.nba.com") ||
 shExpMatch(host, "*.gdyn.veryfunnyads.com") ||
 shExpMatch(host, "*.gearwom.de") ||
 shExpMatch(host, "*.gedichten-voor-iedereen.com") ||
-shExpMatch(host, "*.geede.info") ||
 shExpMatch(host, "*.geegad.com") ||
 shExpMatch(host, "*.geekactive.com") ||
 shExpMatch(host, "*.geico.com.ssl.sc.omtrdc.net") ||
@@ -6915,7 +6920,6 @@ shExpMatch(host, "*.goclick.com") ||
 shExpMatch(host, "*.gocm.c.appier.net") ||
 shExpMatch(host, "*.godlygeese.com") ||
 shExpMatch(host, "*.gohindidatingindiafed.live") ||
-shExpMatch(host, "*.goi08150kh.com") ||
 shExpMatch(host, "*.goingplatinum.com") ||
 shExpMatch(host, "*.goku.brightcove.com") ||
 shExpMatch(host, "*.goldbye.vicp.net") ||
@@ -6963,6 +6967,7 @@ shExpMatch(host, "*.gracefulmilk.com") ||
 shExpMatch(host, "*.gracefulsock.com") ||
 shExpMatch(host, "*.grafstat.ro") ||
 shExpMatch(host, "*.grainmass.com") ||
+shExpMatch(host, "*.grammarbaby.com") ||
 shExpMatch(host, "*.grand-eight.club") ||
 shExpMatch(host, "*.grandfatherguitar.com") ||
 shExpMatch(host, "*.grandhuntings.com") ||
@@ -7053,7 +7058,6 @@ shExpMatch(host, "*.gwiqcdn.globalwebindex.net") ||
 shExpMatch(host, "*.gwmtracking.com") ||
 shExpMatch(host, "*.gwrtdp-tn690bfadt.tclclouds.com") ||
 shExpMatch(host, "*.gyazo.nl") ||
-shExpMatch(host, "*.gynax.com") ||
 shExpMatch(host, "*.h-adashx.ut.alibaba.com") ||
 shExpMatch(host, "*.h-adashx.ut.taobao.com") ||
 shExpMatch(host, "*.h-adashx4ae.ut.taobao.com") ||
@@ -7162,7 +7166,6 @@ shExpMatch(host, "*.hexcan.com") ||
 shExpMatch(host, "*.hexusads.fluent.ltd.uk") ||
 shExpMatch(host, "*.heyos.com") ||
 shExpMatch(host, "*.heywire.com") ||
-shExpMatch(host, "*.heyzap.com") ||
 shExpMatch(host, "*.hf5rbejvpwds.com") ||
 shExpMatch(host, "*.hfc195b.com") ||
 shExpMatch(host, "*.hgads.com") ||
@@ -7263,7 +7266,6 @@ shExpMatch(host, "*.hook.integromat.com") ||
 shExpMatch(host, "*.hookedmediagroup.com") ||
 shExpMatch(host, "*.horizon.mashable.com") ||
 shExpMatch(host, "*.horizon.sailthru.com") ||
-shExpMatch(host, "*.horsed44.com") ||
 shExpMatch(host, "*.hospitablehall.com") ||
 shExpMatch(host, "*.hospitablehat.com") ||
 shExpMatch(host, "*.hostedads.realitykings.com") ||
@@ -7281,12 +7283,10 @@ shExpMatch(host, "*.hotlog.ru") ||
 shExpMatch(host, "*.hotrank.com.tw") ||
 shExpMatch(host, "*.hotranks.com") ||
 shExpMatch(host, "*.hotsgolfexport.loan") ||
-shExpMatch(host, "*.houseads-prod.elasticbeanstalk.com") ||
 shExpMatch(host, "*.houseads.ttpsdk.info") ||
 shExpMatch(host, "*.hoverowl.com") ||
 shExpMatch(host, "*.howdoesin.net") ||
 shExpMatch(host, "*.howdyinbox.com") ||
-shExpMatch(host, "*.hpfkvr.icu") ||
 shExpMatch(host, "*.hpsff.live") ||
 shExpMatch(host, "*.hr-engine.xclaimwords.net") ||
 shExpMatch(host, "*.hrzn-nxt.com") ||
@@ -7483,6 +7483,7 @@ shExpMatch(host, "*.im.jiguang.cn") ||
 shExpMatch(host, "*.im.ov.yahoo.co.jp") ||
 shExpMatch(host, "*.im64.jpush.cn") ||
 shExpMatch(host, "*.ima3vpaid.appspot.com") ||
+shExpMatch(host, "*.imads.integral-marketing.com") ||
 shExpMatch(host, "*.imadworks.rediff.com") ||
 shExpMatch(host, "*.image.cauly.co.kr") ||
 shExpMatch(host, "*.image.influenster.com") ||
@@ -7688,7 +7689,6 @@ shExpMatch(host, "*.insticator.com") ||
 shExpMatch(host, "*.instrumentinsect.com") ||
 shExpMatch(host, "*.instrumentsponge.com") ||
 shExpMatch(host, "*.int.akisinn.info") ||
-shExpMatch(host, "*.int.akisinn.me") ||
 shExpMatch(host, "*.int.akisinn.site") ||
 shExpMatch(host, "*.int.dewrain.life") ||
 shExpMatch(host, "*.int.dewrain.site") ||
@@ -7696,8 +7696,6 @@ shExpMatch(host, "*.int.dewrain.world") ||
 shExpMatch(host, "*.int.vaicore.site") ||
 shExpMatch(host, "*.int.vaicore.store") ||
 shExpMatch(host, "*.int.vlancaa.fun") ||
-shExpMatch(host, "*.int.vlancaa.site") ||
-shExpMatch(host, "*.integral-marketing.com") ||
 shExpMatch(host, "*.integration.richrelevance.com") ||
 shExpMatch(host, "*.intelli-direct.com") ||
 shExpMatch(host, "*.intelliads.com") ||
@@ -7961,7 +7959,6 @@ shExpMatch(host, "*.justtroll.it") ||
 shExpMatch(host, "*.justwebads.com") ||
 shExpMatch(host, "*.justwebcards.com") ||
 shExpMatch(host, "*.justwowjars.com") ||
-shExpMatch(host, "*.jybsb9oyss.com") ||
 shExpMatch(host, "*.k.iinfo.cz") ||
 shExpMatch(host, "*.k.streamrail.com") ||
 shExpMatch(host, "*.k54nw.pw") ||
@@ -8049,7 +8046,6 @@ shExpMatch(host, "*.kraken.rambler.ru") ||
 shExpMatch(host, "*.krater.iprom.net") ||
 shExpMatch(host, "*.kreatemore.com") ||
 shExpMatch(host, "*.krs.ymxpb.com") ||
-shExpMatch(host, "*.krt.asycxtz.cn") ||
 shExpMatch(host, "*.krutilka.net") ||
 shExpMatch(host, "*.krxd.net") ||
 shExpMatch(host, "*.kt-g.de") ||
@@ -8176,7 +8172,6 @@ shExpMatch(host, "*.lftracker.leadfeeder.com") ||
 shExpMatch(host, "*.lg-release-tracking-8080.gcld-line.com") ||
 shExpMatch(host, "*.lg.smardroid.com") ||
 shExpMatch(host, "*.lgsmartad.com") ||
-shExpMatch(host, "*.lgvlbd.icu") ||
 shExpMatch(host, "*.li.alibris.com") ||
 shExpMatch(host, "*.li.azstarnet.com") ||
 shExpMatch(host, "*.li.dailycaller.com") ||
@@ -8206,6 +8201,7 @@ shExpMatch(host, "*.liftoff.io") ||
 shExpMatch(host, "*.ligatus.com") ||
 shExpMatch(host, "*.ligatus.de") ||
 shExpMatch(host, "*.lightcushion.com") ||
+shExpMatch(host, "*.lighteatery.com") ||
 shExpMatch(host, "*.lightenafterthought.com") ||
 shExpMatch(host, "*.lightning.cnn.com") ||
 shExpMatch(host, "*.lightningcast.net") ||
@@ -8341,10 +8337,8 @@ shExpMatch(host, "*.log.apkomega.com") ||
 shExpMatch(host, "*.log.appbundledownload.com") ||
 shExpMatch(host, "*.log.avlyun.com") ||
 shExpMatch(host, "*.log.avlyun.sec.intl.miui.com") ||
-shExpMatch(host, "*.log.bloodsugars.live") ||
 shExpMatch(host, "*.log.btopenworld.com") ||
 shExpMatch(host, "*.log.calomeal.com") ||
-shExpMatch(host, "*.log.cleandesigner.live") ||
 shExpMatch(host, "*.log.cleanertoolboxonline.live") ||
 shExpMatch(host, "*.log.cleanerwish.live") ||
 shExpMatch(host, "*.log.cleansweepplu.com") ||
@@ -8405,7 +8399,6 @@ shExpMatch(host, "*.log.smartclearpro.com") ||
 shExpMatch(host, "*.log.snapdeal.com") ||
 shExpMatch(host, "*.log.snow.me") ||
 shExpMatch(host, "*.log.stickflow.xyz") ||
-shExpMatch(host, "*.log.suddenclean.com") ||
 shExpMatch(host, "*.log.sweepycleanplus.com") ||
 shExpMatch(host, "*.log.talkie-ai.com") ||
 shExpMatch(host, "*.log.tapatalk.com") ||
@@ -8450,6 +8443,7 @@ shExpMatch(host, "*.loggerx.com") ||
 shExpMatch(host, "*.logging.admicro.vn") ||
 shExpMatch(host, "*.logging.api.intuit.com") ||
 shExpMatch(host, "*.logging.fishsticksgames.com") ||
+shExpMatch(host, "*.logging.zozo.com") ||
 shExpMatch(host, "*.logic.anzuinfra.com") ||
 shExpMatch(host, "*.lognormal.net") ||
 shExpMatch(host, "*.logo.onlinewebstat.com") ||
@@ -8702,6 +8696,7 @@ shExpMatch(host, "*.matheranalytics.com") ||
 shExpMatch(host, "*.mathtag.com") ||
 shExpMatch(host, "*.mathtag.com.edgekey.net") ||
 shExpMatch(host, "*.maticooads.com") ||
+shExpMatch(host, "*.matk.temu.com") ||
 shExpMatch(host, "*.matomo.activate.cz") ||
 shExpMatch(host, "*.matomo.crossiety.app") ||
 shExpMatch(host, "*.matomo.podslink.net") ||
@@ -8713,7 +8708,6 @@ shExpMatch(host, "*.matteodallombra.net") ||
 shExpMatch(host, "*.mautic.com") ||
 shExpMatch(host, "*.max.i12.de") ||
 shExpMatch(host, "*.maxbounty.com") ||
-shExpMatch(host, "*.maxesads.ru") ||
 shExpMatch(host, "*.maximiser.net") ||
 shExpMatch(host, "*.maximumcash.com") ||
 shExpMatch(host, "*.maxonclick.com") ||
@@ -8760,6 +8754,7 @@ shExpMatch(host, "*.measuremap.com") ||
 shExpMatch(host, "*.measurementapi.com") ||
 shExpMatch(host, "*.meatydime.com") ||
 shExpMatch(host, "*.mebed.dm-event.net") ||
+shExpMatch(host, "*.med.heyzap.com") ||
 shExpMatch(host, "*.meddleplant.com") ||
 shExpMatch(host, "*.media-0.vpptechnologies.com") ||
 shExpMatch(host, "*.media-1.vpptechnologies.com") ||
@@ -9208,7 +9203,6 @@ shExpMatch(host, "*.moatpixel1.edgekey.net") ||
 shExpMatch(host, "*.mob2.bpt.apprevork.com") ||
 shExpMatch(host, "*.mob2.cactus-bp.com") ||
 shExpMatch(host, "*.mob2.healthapplines.com") ||
-shExpMatch(host, "*.mob2.healthtrackergroup.com") ||
 shExpMatch(host, "*.mob2.musicgostudio.com") ||
 shExpMatch(host, "*.mob2.mymusic2025.com") ||
 shExpMatch(host, "*.mob2.welltastic-app.com") ||
@@ -9276,6 +9270,7 @@ shExpMatch(host, "*.mobyt.com") ||
 shExpMatch(host, "*.mocean.mobi") ||
 shExpMatch(host, "*.moceanmobile.com") ||
 shExpMatch(host, "*.modbati.site") ||
+shExpMatch(host, "*.model-api.learnings.ai") ||
 shExpMatch(host, "*.modernpricing.com") ||
 shExpMatch(host, "*.modifyeyes.com") ||
 shExpMatch(host, "*.modularmental.com") ||
@@ -9319,6 +9314,7 @@ shExpMatch(host, "*.monsterpops.com") ||
 shExpMatch(host, "*.mookie1.com") ||
 shExpMatch(host, "*.mookie1.com.edgekey.net") ||
 shExpMatch(host, "*.moolahmedia.com") ||
+shExpMatch(host, "*.moonwager.com") ||
 shExpMatch(host, "*.moorshoes.com") ||
 shExpMatch(host, "*.mopub-win-us-east.bksn.se") ||
 shExpMatch(host, "*.mopub.com") ||
@@ -9376,7 +9372,6 @@ shExpMatch(host, "*.msg.simeji.me") ||
 shExpMatch(host, "*.msga.cupid.iqiyi.com") ||
 shExpMatch(host, "*.msgtag.com") ||
 shExpMatch(host, "*.msnads-wm9.fplive.net") ||
-shExpMatch(host, "*.mssdk-boot.cpacutapi.com") ||
 shExpMatch(host, "*.mssdk-va.byteoversea.com") ||
 shExpMatch(host, "*.mssdk.capcutapi.us") ||
 shExpMatch(host, "*.mstrlytcs.com") ||
@@ -9573,7 +9568,6 @@ shExpMatch(host, "*.net.salmonads.com") ||
 shExpMatch(host, "*.netaffiliation.com") ||
 shExpMatch(host, "*.netagent.cz") ||
 shExpMatch(host, "*.netapm.music.163.com") ||
-shExpMatch(host, "*.netavenir.com") ||
 shExpMatch(host, "*.netclickstats.com") ||
 shExpMatch(host, "*.netcommunities.com") ||
 shExpMatch(host, "*.netdirect.nl") ||
@@ -9778,6 +9772,7 @@ shExpMatch(host, "*.objecthero.com") ||
 shExpMatch(host, "*.obs.sd4823.spglobal.com") ||
 shExpMatch(host, "*.obscenesidewalk.com") ||
 shExpMatch(host, "*.observantice.com") ||
+shExpMatch(host, "*.obus-conf-in.heytapmobile.com") ||
 shExpMatch(host, "*.obus-in.dc.heytapmobile.com") ||
 shExpMatch(host, "*.oc.umeng.com") ||
 shExpMatch(host, "*.oceancloudhosts.com") ||
@@ -9811,7 +9806,6 @@ shExpMatch(host, "*.ogury.com") ||
 shExpMatch(host, "*.oiawh.top") ||
 shExpMatch(host, "*.oimg.nbcuni.com") ||
 shExpMatch(host, "*.ojrq.net") ||
-shExpMatch(host, "*.okloib88.com") ||
 shExpMatch(host, "*.oktrk.com") ||
 shExpMatch(host, "*.olaris.com.au") ||
 shExpMatch(host, "*.olc.yodo1api.com") ||
@@ -10002,6 +9996,7 @@ shExpMatch(host, "*.otherhalf.life") ||
 shExpMatch(host, "*.otherlevels.com") ||
 shExpMatch(host, "*.otherossettlement.com") ||
 shExpMatch(host, "*.otherprofit.com") ||
+shExpMatch(host, "*.otidapi.com") ||
 shExpMatch(host, "*.otracking.com") ||
 shExpMatch(host, "*.ots.optimize.webtrends.com") ||
 shExpMatch(host, "*.otto-images.developershed.com") ||
@@ -10334,7 +10329,6 @@ shExpMatch(host, "*.piquantprice.com") ||
 shExpMatch(host, "*.piquantstove.com") ||
 shExpMatch(host, "*.piquantvortex.com") ||
 shExpMatch(host, "*.piroquealcmene.com") ||
-shExpMatch(host, "*.pithyiwgz.top") ||
 shExpMatch(host, "*.piwik.cam-content.com") ||
 shExpMatch(host, "*.piwik.datawrapper.de") ||
 shExpMatch(host, "*.piwik.ientry.com") ||
@@ -10356,7 +10350,6 @@ shExpMatch(host, "*.pixel-a.basis.net") ||
 shExpMatch(host, "*.pixel-static.spotify.com") ||
 shExpMatch(host, "*.pixel.adacado.com") ||
 shExpMatch(host, "*.pixel.adcrowd.com") ||
-shExpMatch(host, "*.pixel.admobclick.com") ||
 shExpMatch(host, "*.pixel.adtelligent.com") ||
 shExpMatch(host, "*.pixel.captora.com") ||
 shExpMatch(host, "*.pixel.condenastdigital.com") ||
@@ -10556,7 +10549,6 @@ shExpMatch(host, "*.postimage.co") ||
 shExpMatch(host, "*.postitial.com") ||
 shExpMatch(host, "*.postmedia.demdex.net") ||
 shExpMatch(host, "*.postrelease.com") ||
-shExpMatch(host, "*.postut.cn") ||
 shExpMatch(host, "*.potatoinvention.com") ||
 shExpMatch(host, "*.potenza.cz") ||
 shExpMatch(host, "*.potsaglu.net") ||
@@ -11432,7 +11424,6 @@ shExpMatch(host, "*.ruthlessdegree.com") ||
 shExpMatch(host, "*.ruthlessmilk.com") ||
 shExpMatch(host, "*.ruthlessrobin.com") ||
 shExpMatch(host, "*.rutrk.org") ||
-shExpMatch(host, "*.ruuaqkw.com") ||
 shExpMatch(host, "*.rw-yieldmo-com-1673518954.ap-southeast-1.elb.amazonaws.com") ||
 shExpMatch(host, "*.rw-yieldmo-com-1857737650.us-west-2.elb.amazonaws.com") ||
 shExpMatch(host, "*.rythmxchange.com") ||
@@ -11457,6 +11448,7 @@ shExpMatch(host, "*.s.dmmew.com") ||
 shExpMatch(host, "*.s.hisp.in") ||
 shExpMatch(host, "*.s.idio.co") ||
 shExpMatch(host, "*.s.jpush.cn") ||
+shExpMatch(host, "*.s.onlinharshmadia.com") ||
 shExpMatch(host, "*.s.pixsrvcs.com") ||
 shExpMatch(host, "*.s.po.st") ||
 shExpMatch(host, "*.s.sharethis.com") ||
@@ -11683,7 +11675,6 @@ shExpMatch(host, "*.sdk.scopely.io") ||
 shExpMatch(host, "*.sdk.split.io") ||
 shExpMatch(host, "*.sdk.starbolt.io") ||
 shExpMatch(host, "*.sdk.stat.foreign.nearme.com.cn") ||
-shExpMatch(host, "*.sdk.stats-locations.com") ||
 shExpMatch(host, "*.sdk.streamrail.com") ||
 shExpMatch(host, "*.sdk.upush.co") ||
 shExpMatch(host, "*.sdk.viantsuite.com") ||
@@ -11701,7 +11692,6 @@ shExpMatch(host, "*.sdkconf.msstatic.com") ||
 shExpMatch(host, "*.sdkconfig.ad.india.xiaomi.com") ||
 shExpMatch(host, "*.sdkconfig.vrvm.com") ||
 shExpMatch(host, "*.sdkgw.us1.twilio.com") ||
-shExpMatch(host, "*.sdks.stats-locations.com") ||
 shExpMatch(host, "*.sdkuaservice.optimove.net") ||
 shExpMatch(host, "*.sdkv2.imaginationunwired.com") ||
 shExpMatch(host, "*.sds.livesegmentservice.com") ||
@@ -11925,6 +11915,7 @@ shExpMatch(host, "*.services.brid.tv") ||
 shExpMatch(host, "*.services.brightline.tv") ||
 shExpMatch(host, "*.services.hearstmags.com") ||
 shExpMatch(host, "*.serving-sys.com") ||
+shExpMatch(host, "*.session-replay.browser-intake-datadoghq.com") ||
 shExpMatch(host, "*.session.bugsnag.kindle.amazon.dev") ||
 shExpMatch(host, "*.sessioncam.com") ||
 shExpMatch(host, "*.sessionm.com") ||
@@ -11952,7 +11943,6 @@ shExpMatch(host, "*.sftrack.searchforce.net") ||
 shExpMatch(host, "*.sg-public-data-api.hoyoverse.com") ||
 shExpMatch(host, "*.sg.adserver.yahoo.com") ||
 shExpMatch(host, "*.sg.c.appier.net") ||
-shExpMatch(host, "*.sg.log.ulivetv.net") ||
 shExpMatch(host, "*.sgmedia.adspirit.net") ||
 shExpMatch(host, "*.sgsnssdk.com.edgekey.net") ||
 shExpMatch(host, "*.sh.creativcdn.net") ||
@@ -11982,7 +11972,6 @@ shExpMatch(host, "*.sharkskids.com") ||
 shExpMatch(host, "*.sharppatch.com") ||
 shExpMatch(host, "*.shauncvar.com") ||
 shExpMatch(host, "*.shd247.click") ||
-shExpMatch(host, "*.sheilaqeb.com") ||
 shExpMatch(host, "*.sher.index.hu") ||
 shExpMatch(host, "*.sherrypetersphoto.com") ||
 shExpMatch(host, "*.shesubscriptions.com") ||
@@ -12486,7 +12475,6 @@ shExpMatch(host, "*.startup.oupeng.com") ||
 shExpMatch(host, "*.startupsuriname.com") ||
 shExpMatch(host, "*.stat-analytics.mediavitrina.ru") ||
 shExpMatch(host, "*.stat-track.com") ||
-shExpMatch(host, "*.stat.apfgexfusion.com") ||
 shExpMatch(host, "*.stat.aport.ru") ||
 shExpMatch(host, "*.stat.appsgeyser.com") ||
 shExpMatch(host, "*.stat.cliche.se") ||
@@ -12963,6 +12951,7 @@ shExpMatch(host, "*.sync.sharethis.com") ||
 shExpMatch(host, "*.sync.technoratimedia.com") ||
 shExpMatch(host, "*.sync.viewdeos.com") ||
 shExpMatch(host, "*.sync1.intentiq.com") ||
+shExpMatch(host, "*.synctrack.io") ||
 shExpMatch(host, "*.syndication.cntrafficpro.com") ||
 shExpMatch(host, "*.syndication.jsadapi.com") ||
 shExpMatch(host, "*.syndication.trafficreps.com") ||
@@ -13085,7 +13074,6 @@ shExpMatch(host, "*.tailsweep.co.uk") ||
 shExpMatch(host, "*.tailsweep.com") ||
 shExpMatch(host, "*.tailsweep.se") ||
 shExpMatch(host, "*.tajs.qq.com") ||
-shExpMatch(host, "*.takethatad.com") ||
 shExpMatch(host, "*.takru.com") ||
 shExpMatch(host, "*.talentedsteel.com") ||
 shExpMatch(host, "*.talk.igexin.com") ||
@@ -13114,7 +13102,6 @@ shExpMatch(host, "*.tapjoy-com-lb-vpc-332546193.us-east-1.elb.amazonaws.com") ||
 shExpMatch(host, "*.tapjoy.com") ||
 shExpMatch(host, "*.tapjoy.net") ||
 shExpMatch(host, "*.tapjoyads.com") ||
-shExpMatch(host, "*.tapone.jp") ||
 shExpMatch(host, "*.tappx.com") ||
 shExpMatch(host, "*.tapresearch.com") ||
 shExpMatch(host, "*.tapsell.ir") ||
@@ -13379,7 +13366,6 @@ shExpMatch(host, "*.tiredthroat.com") ||
 shExpMatch(host, "*.tiresomethunder.com") ||
 shExpMatch(host, "*.tiscaliadv01.webtrekk.net") ||
 shExpMatch(host, "*.title.mximg.com") ||
-shExpMatch(host, "*.tiu6ij9yqn.com") ||
 shExpMatch(host, "*.tivan.naver.com") ||
 shExpMatch(host, "*.tizerclik.com") ||
 shExpMatch(host, "*.tizers.net") ||
@@ -13401,7 +13387,6 @@ shExpMatch(host, "*.tkqlhce.com") ||
 shExpMatch(host, "*.tkrecorder.aotter.net") ||
 shExpMatch(host, "*.tktracker.aotter.net") ||
 shExpMatch(host, "*.tls.dxsvr.com") ||
-shExpMatch(host, "*.tls.telemetry.swe.quicinc.com") ||
 shExpMatch(host, "*.tlvmedia.com") ||
 shExpMatch(host, "*.tm.br.de") ||
 shExpMatch(host, "*.tm.tradetracker.net") ||
@@ -13439,7 +13424,6 @@ shExpMatch(host, "*.tom.allyes.com") ||
 shExpMatch(host, "*.tompriki.gr") ||
 shExpMatch(host, "*.tomtaylorinsurance.com") ||
 shExpMatch(host, "*.tonefuse.com") ||
-shExpMatch(host, "*.tongqing2015.com") ||
 shExpMatch(host, "*.toolcapital.com") ||
 shExpMatch(host, "*.toolce.cn") ||
 shExpMatch(host, "*.toolforthought.com") ||
@@ -13662,6 +13646,7 @@ shExpMatch(host, "*.tracker.freecharge.in") ||
 shExpMatch(host, "*.tracker.gtarcade.com") ||
 shExpMatch(host, "*.tracker.icerocket.com") ||
 shExpMatch(host, "*.tracker.leadenhancer.com") ||
+shExpMatch(host, "*.tracker.metricool.com") ||
 shExpMatch(host, "*.tracker.mmdlv.it") ||
 shExpMatch(host, "*.tracker.mozo.com.au") ||
 shExpMatch(host, "*.tracker.nbcuas.com") ||
@@ -13673,10 +13658,8 @@ shExpMatch(host, "*.tracker.squidanalytics.com") ||
 shExpMatch(host, "*.tracker.srta.spectrum.com") ||
 shExpMatch(host, "*.tracker.str-nrg.com") ||
 shExpMatch(host, "*.tracker.tianmu.mobi") ||
-shExpMatch(host, "*.tracker.ulivetv.net") ||
 shExpMatch(host, "*.tracker.winudf.com") ||
 shExpMatch(host, "*.tracker.wordstream.com") ||
-shExpMatch(host, "*.trackernew.ulivetv.net") ||
 shExpMatch(host, "*.trackers.fubo.tv") ||
 shExpMatch(host, "*.trackers.voodoo-analytics.io") ||
 shExpMatch(host, "*.trackersdk.bdash-cloud.com") ||
@@ -13713,6 +13696,7 @@ shExpMatch(host, "*.tracking.cybertips.uk") ||
 shExpMatch(host, "*.tracking.directservices.it") ||
 shExpMatch(host, "*.tracking.dsmmadvantage.com") ||
 shExpMatch(host, "*.tracking.dtiserv2.com") ||
+shExpMatch(host, "*.tracking.effinity.fr") ||
 shExpMatch(host, "*.tracking.epicgames.com") ||
 shExpMatch(host, "*.tracking.everydayhealth.com") ||
 shExpMatch(host, "*.tracking.fanbridge.com") ||
@@ -14053,7 +14037,6 @@ shExpMatch(host, "*.umeng.co") ||
 shExpMatch(host, "*.umengacs.m.taobao.com") ||
 shExpMatch(host, "*.umengcloud.com") ||
 shExpMatch(host, "*.umengjmacs.m.taobao.com") ||
-shExpMatch(host, "*.umphek.com") ||
 shExpMatch(host, "*.umtrack.com") ||
 shExpMatch(host, "*.unablehope.com") ||
 shExpMatch(host, "*.unaccountablecreator.com") ||
@@ -14069,10 +14052,10 @@ shExpMatch(host, "*.undertonenetworks.com") ||
 shExpMatch(host, "*.unequalbrake.com") ||
 shExpMatch(host, "*.unequaltrail.com") ||
 shExpMatch(host, "*.unicontainers.com") ||
-shExpMatch(host, "*.unicume.com") ||
 shExpMatch(host, "*.unid.go.com") ||
 shExpMatch(host, "*.unidentifiedanalytics.web.app") ||
 shExpMatch(host, "*.unifyaddition.com") ||
+shExpMatch(host, "*.unifybots.com") ||
 shExpMatch(host, "*.unigraphix.co") ||
 shExpMatch(host, "*.unimhk.com") ||
 shExpMatch(host, "*.unintentionallyintent.com") ||
@@ -14104,7 +14087,6 @@ shExpMatch(host, "*.unwrittenspot.com") ||
 shExpMatch(host, "*.uop.umeng.com") ||
 shExpMatch(host, "*.up-hl.3g.qq.com") ||
 shExpMatch(host, "*.up.nytimes.com") ||
-shExpMatch(host, "*.up.ousabq.tech") ||
 shExpMatch(host, "*.upalytics.com") ||
 shExpMatch(host, "*.upc.zztfly.com") ||
 shExpMatch(host, "*.update-java.kit.net") ||
@@ -14156,7 +14138,6 @@ shExpMatch(host, "*.usapromotravel.com") ||
 shExpMatch(host, "*.uscfootball.us") ||
 shExpMatch(host, "*.usdiagnosis.icocofun.com") ||
 shExpMatch(host, "*.use-cr.svr-algorix.com") ||
-shExpMatch(host, "*.use-trk.monetune.com") ||
 shExpMatch(host, "*.use.convertglobal.com") ||
 shExpMatch(host, "*.usedexample.com") ||
 shExpMatch(host, "*.usefomo.com") ||
@@ -14184,7 +14165,6 @@ shExpMatch(host, "*.utrack.hexun.com") ||
 shExpMatch(host, "*.uttermosthobbies.com") ||
 shExpMatch(host, "*.uu.domainforlite.com") ||
 shExpMatch(host, "*.uu8002.club") ||
-shExpMatch(host, "*.uydeqs9.xyz") ||
 shExpMatch(host, "*.v-collector.dp.aws.charter.com") ||
 shExpMatch(host, "*.v-links.net") ||
 shExpMatch(host, "*.v.bsvideos.com") ||
@@ -14204,7 +14184,6 @@ shExpMatch(host, "*.v2.yieldlove-ad-serving.net") ||
 shExpMatch(host, "*.v5.chinoc.net") ||
 shExpMatch(host, "*.v6analytics.htmedia.in.edgekey.net") ||
 shExpMatch(host, "*.v8.analytics.pinsightmedia.com") ||
-shExpMatch(host, "*.v8b9c0x1z2.sai7348.xyz") ||
 shExpMatch(host, "*.vads.net.vn") ||
 shExpMatch(host, "*.vaicore.xyz") ||
 shExpMatch(host, "*.valerie.forbes.com") ||
@@ -14353,7 +14332,6 @@ shExpMatch(host, "*.vmn.net") ||
 shExpMatch(host, "*.vmweb.net") ||
 shExpMatch(host, "*.vnb77.com") ||
 shExpMatch(host, "*.vnet.cn") ||
-shExpMatch(host, "*.vniddlg.xyz") ||
 shExpMatch(host, "*.vntsm.com") ||
 shExpMatch(host, "*.vnumedia01.webtrekk.net") ||
 shExpMatch(host, "*.vod-mplayer.sooplive.com") ||
@@ -14678,7 +14656,6 @@ shExpMatch(host, "*.wtaccesscontrol.com") ||
 shExpMatch(host, "*.wtgqhq.icu") ||
 shExpMatch(host, "*.wtlive.com") ||
 shExpMatch(host, "*.wtp101.com") ||
-shExpMatch(host, "*.wtraff.com") ||
 shExpMatch(host, "*.wtsdc.worldnow.com") ||
 shExpMatch(host, "*.wtvertnet.com") ||
 shExpMatch(host, "*.wugroansaghadry.com") ||
@@ -14896,7 +14873,6 @@ shExpMatch(host, "*.ysdk.qq.com") ||
 shExpMatch(host, "*.ytdownloader.com") ||
 shExpMatch(host, "*.ythingy.com") ||
 shExpMatch(host, "*.ytwrf4a.win") ||
-shExpMatch(host, "*.yuhuads.com") ||
 shExpMatch(host, "*.yuilop.com") ||
 shExpMatch(host, "*.yukongoldextremeapp.com") ||
 shExpMatch(host, "*.yum.mom") ||
@@ -14990,6 +14966,7 @@ shExpMatch(host, "0532a9.r.axf8.net") ||
 shExpMatch(host, "064bdf.r.axf8.net") ||
 shExpMatch(host, "0d7292.r.axf8.net") ||
 shExpMatch(host, "0f36f3.r.axf8.net") ||
+shExpMatch(host, "1-1ads.com") ||
 shExpMatch(host, "1.ofsnetwork.com") ||
 shExpMatch(host, "100webads.com") ||
 shExpMatch(host, "1018d7.r.axf8.net") ||
@@ -15165,6 +15142,7 @@ shExpMatch(host, "a.evo.co.uk") ||
 shExpMatch(host, "a.fandango.com") ||
 shExpMatch(host, "a.farlex.com") ||
 shExpMatch(host, "a.fox.com") ||
+shExpMatch(host, "a.gdfsnt.com") ||
 shExpMatch(host, "a.goember.com") ||
 shExpMatch(host, "a.gsmarena.com") ||
 shExpMatch(host, "a.heavy-r.com") ||
@@ -16348,6 +16326,7 @@ shExpMatch(host, "ads.hearstmags.com") ||
 shExpMatch(host, "ads.heartlight.org") ||
 shExpMatch(host, "ads.hexun.com") ||
 shExpMatch(host, "ads.heytapmobi.com") ||
+shExpMatch(host, "ads.heyzap.com") ||
 shExpMatch(host, "ads.hideyourarms.com") ||
 shExpMatch(host, "ads.highdefdigest.com") ||
 shExpMatch(host, "ads.hobyto.com") ||
@@ -17180,6 +17159,7 @@ shExpMatch(host, "advnt.com") ||
 shExpMatch(host, "advombat.ru") ||
 shExpMatch(host, "advs.adgorithms.com") ||
 shExpMatch(host, "advshield.goforandroid.com") ||
+shExpMatch(host, "adwangmail.com") ||
 shExpMatch(host, "adwareremovergold.com") ||
 shExpMatch(host, "adwarespy.com") ||
 shExpMatch(host, "adwebone.com") ||
@@ -17337,6 +17317,7 @@ shExpMatch(host, "agnes.scloud.lfengmobile.com") ||
 shExpMatch(host, "agreeablearch.com") ||
 shExpMatch(host, "agreeablestew.com") ||
 shExpMatch(host, "agreeabletouch.com") ||
+shExpMatch(host, "agt.p.360.cn") ||
 shExpMatch(host, "ah-ha.com") ||
 shExpMatch(host, "ahalogy.com") ||
 shExpMatch(host, "aheadday.com") ||
@@ -17456,7 +17437,6 @@ shExpMatch(host, "amdcopen.m.taobao.com") ||
 shExpMatch(host, "americanairlines.demdex.net") ||
 shExpMatch(host, "americash.com") ||
 shExpMatch(host, "amethystzenith.com") ||
-shExpMatch(host, "amidsttruly.com") ||
 shExpMatch(host, "amillionads.com") ||
 shExpMatch(host, "amoad.com") ||
 shExpMatch(host, "amobee.com") ||
@@ -17546,6 +17526,7 @@ shExpMatch(host, "analytics.dns-shop.ru") ||
 shExpMatch(host, "analytics.edgekey.net") ||
 shExpMatch(host, "analytics.enjoymobiserver.com") ||
 shExpMatch(host, "analytics.ext.go-tellm.com") ||
+shExpMatch(host, "analytics.falais.com") ||
 shExpMatch(host, "analytics.ff.avast.com") ||
 shExpMatch(host, "analytics.fosrv.com") ||
 shExpMatch(host, "analytics.fuckingawesome.com") ||
@@ -18549,6 +18530,7 @@ shExpMatch(host, "bi-tracker-global.rivergame.net") ||
 shExpMatch(host, "bi.manhuaren.com") ||
 shExpMatch(host, "bi.yeshen.com") ||
 shExpMatch(host, "bid.adview.cn") ||
+shExpMatch(host, "bid.buluken.com") ||
 shExpMatch(host, "bid.ctv.house") ||
 shExpMatch(host, "bidbarrel.cbsnews.com") ||
 shExpMatch(host, "bidclix.com") ||
@@ -19107,7 +19089,6 @@ shExpMatch(host, "cbola-logging-1-t3.us-east-1.elasticbeanstalk.com") ||
 shExpMatch(host, "cbproads.com") ||
 shExpMatch(host, "cbsi.demdex.net") ||
 shExpMatch(host, "cbx.net") ||
-shExpMatch(host, "cbzxy.com") ||
 shExpMatch(host, "cc.iwon.com") ||
 shExpMatch(host, "cc.lbesec.com") ||
 shExpMatch(host, "cc.swiftype.com") ||
@@ -19440,6 +19421,7 @@ shExpMatch(host, "clarity.ms") ||
 shExpMatch(host, "clashmobile.com") ||
 shExpMatch(host, "class-act-clicks.com") ||
 shExpMatch(host, "classifieds1000.com") ||
+shExpMatch(host, "classify-app-in.allawnos.com") ||
 shExpMatch(host, "clck.ru") ||
 shExpMatch(host, "cleanhaircut.com") ||
 shExpMatch(host, "clear-request.com") ||
@@ -19862,6 +19844,7 @@ shExpMatch(host, "content.ad") ||
 shExpMatch(host, "content.ad2iction.com") ||
 shExpMatch(host, "content.adacado.com") ||
 shExpMatch(host, "content.adspynet.com") ||
+shExpMatch(host, "content.integral-marketing.com") ||
 shExpMatch(host, "content.linkoffers.net") ||
 shExpMatch(host, "content.maropost.com") ||
 shExpMatch(host, "content.mkt51.net") ||
@@ -20493,7 +20476,6 @@ shExpMatch(host, "dialerporn.com") ||
 shExpMatch(host, "dianomi.com") ||
 shExpMatch(host, "dianomioffers.co.uk") ||
 shExpMatch(host, "dicarlotrack.com") ||
-shExpMatch(host, "dicecandies.com") ||
 shExpMatch(host, "dickssportinggoods.demdex.net") ||
 shExpMatch(host, "did.ijinshan.com") ||
 shExpMatch(host, "didtal.com") ||
@@ -20667,7 +20649,6 @@ shExpMatch(host, "dramaticcondition.com") ||
 shExpMatch(host, "dramaticdirection.com") ||
 shExpMatch(host, "drawbrid.ge") ||
 shExpMatch(host, "drawservant.com") ||
-shExpMatch(host, "drbbzzs.xyz") ||
 shExpMatch(host, "dreamad.org") ||
 shExpMatch(host, "dreamycanyon.com") ||
 shExpMatch(host, "dressexpansion.com") ||
@@ -20869,7 +20850,6 @@ shExpMatch(host, "elderlytown.com") ||
 shExpMatch(host, "electosake.com") ||
 shExpMatch(host, "electroweb.be") ||
 shExpMatch(host, "elegantboulevard.com") ||
-shExpMatch(host, "elephantdata.net") ||
 shExpMatch(host, "elephantqueue.com") ||
 shExpMatch(host, "eligibility.wootric.com") ||
 shExpMatch(host, "elincha.com") ||
@@ -20952,6 +20932,7 @@ shExpMatch(host, "engagement.inmarket.com") ||
 shExpMatch(host, "engageya.com") ||
 shExpMatch(host, "engine.adspynet.com") ||
 shExpMatch(host, "engine.awaps.net") ||
+shExpMatch(host, "engine.espace.netavenir.com") ||
 shExpMatch(host, "engine.nectarads.com") ||
 shExpMatch(host, "engine.spoutable.com") ||
 shExpMatch(host, "engine.trklnks.com") ||
@@ -21295,6 +21276,7 @@ shExpMatch(host, "fastdownload10.com") ||
 shExpMatch(host, "fastenfather.com") ||
 shExpMatch(host, "fasterfineart.com") ||
 shExpMatch(host, "fasterjson.com") ||
+shExpMatch(host, "fastertrain.com") ||
 shExpMatch(host, "fastg8.pool.iponweb.net") ||
 shExpMatch(host, "fastly-insights.com") ||
 shExpMatch(host, "fastnclick.com") ||
@@ -21640,10 +21622,10 @@ shExpMatch(host, "fwcdn2.com") ||
 shExpMatch(host, "fwmrm.net") ||
 shExpMatch(host, "fxclix.com") ||
 shExpMatch(host, "fxinvestigate.com") ||
-shExpMatch(host, "fxlcvd.icu") ||
 shExpMatch(host, "fxltsbl.com") ||
 shExpMatch(host, "fxstyle.net") ||
 shExpMatch(host, "fyber.com") ||
+shExpMatch(host, "fyc.heyzap.com") ||
 shExpMatch(host, "g-pixel.invitemedia.com") ||
 shExpMatch(host, "g.analytics.versa-ai.com") ||
 shExpMatch(host, "g.c.appier.net") ||
@@ -21715,7 +21697,6 @@ shExpMatch(host, "gdyn.nba.com") ||
 shExpMatch(host, "gdyn.veryfunnyads.com") ||
 shExpMatch(host, "gearwom.de") ||
 shExpMatch(host, "gedichten-voor-iedereen.com") ||
-shExpMatch(host, "geede.info") ||
 shExpMatch(host, "geegad.com") ||
 shExpMatch(host, "geekactive.com") ||
 shExpMatch(host, "geico.com.ssl.sc.omtrdc.net") ||
@@ -21894,7 +21875,6 @@ shExpMatch(host, "goclick.com") ||
 shExpMatch(host, "gocm.c.appier.net") ||
 shExpMatch(host, "godlygeese.com") ||
 shExpMatch(host, "gohindidatingindiafed.live") ||
-shExpMatch(host, "goi08150kh.com") ||
 shExpMatch(host, "goingplatinum.com") ||
 shExpMatch(host, "goku.brightcove.com") ||
 shExpMatch(host, "goldbye.vicp.net") ||
@@ -21942,6 +21922,7 @@ shExpMatch(host, "gracefulmilk.com") ||
 shExpMatch(host, "gracefulsock.com") ||
 shExpMatch(host, "grafstat.ro") ||
 shExpMatch(host, "grainmass.com") ||
+shExpMatch(host, "grammarbaby.com") ||
 shExpMatch(host, "grand-eight.club") ||
 shExpMatch(host, "grandfatherguitar.com") ||
 shExpMatch(host, "grandhuntings.com") ||
@@ -22032,7 +22013,6 @@ shExpMatch(host, "gwiqcdn.globalwebindex.net") ||
 shExpMatch(host, "gwmtracking.com") ||
 shExpMatch(host, "gwrtdp-tn690bfadt.tclclouds.com") ||
 shExpMatch(host, "gyazo.nl") ||
-shExpMatch(host, "gynax.com") ||
 shExpMatch(host, "h-adashx.ut.alibaba.com") ||
 shExpMatch(host, "h-adashx.ut.taobao.com") ||
 shExpMatch(host, "h-adashx4ae.ut.taobao.com") ||
@@ -22141,7 +22121,6 @@ shExpMatch(host, "hexcan.com") ||
 shExpMatch(host, "hexusads.fluent.ltd.uk") ||
 shExpMatch(host, "heyos.com") ||
 shExpMatch(host, "heywire.com") ||
-shExpMatch(host, "heyzap.com") ||
 shExpMatch(host, "hf5rbejvpwds.com") ||
 shExpMatch(host, "hfc195b.com") ||
 shExpMatch(host, "hgads.com") ||
@@ -22242,7 +22221,6 @@ shExpMatch(host, "hook.integromat.com") ||
 shExpMatch(host, "hookedmediagroup.com") ||
 shExpMatch(host, "horizon.mashable.com") ||
 shExpMatch(host, "horizon.sailthru.com") ||
-shExpMatch(host, "horsed44.com") ||
 shExpMatch(host, "hospitablehall.com") ||
 shExpMatch(host, "hospitablehat.com") ||
 shExpMatch(host, "hostedads.realitykings.com") ||
@@ -22260,12 +22238,10 @@ shExpMatch(host, "hotlog.ru") ||
 shExpMatch(host, "hotrank.com.tw") ||
 shExpMatch(host, "hotranks.com") ||
 shExpMatch(host, "hotsgolfexport.loan") ||
-shExpMatch(host, "houseads-prod.elasticbeanstalk.com") ||
 shExpMatch(host, "houseads.ttpsdk.info") ||
 shExpMatch(host, "hoverowl.com") ||
 shExpMatch(host, "howdoesin.net") ||
 shExpMatch(host, "howdyinbox.com") ||
-shExpMatch(host, "hpfkvr.icu") ||
 shExpMatch(host, "hpsff.live") ||
 shExpMatch(host, "hr-engine.xclaimwords.net") ||
 shExpMatch(host, "hrzn-nxt.com") ||
@@ -22462,6 +22438,7 @@ shExpMatch(host, "im.jiguang.cn") ||
 shExpMatch(host, "im.ov.yahoo.co.jp") ||
 shExpMatch(host, "im64.jpush.cn") ||
 shExpMatch(host, "ima3vpaid.appspot.com") ||
+shExpMatch(host, "imads.integral-marketing.com") ||
 shExpMatch(host, "imadworks.rediff.com") ||
 shExpMatch(host, "image.cauly.co.kr") ||
 shExpMatch(host, "image.influenster.com") ||
@@ -22667,7 +22644,6 @@ shExpMatch(host, "insticator.com") ||
 shExpMatch(host, "instrumentinsect.com") ||
 shExpMatch(host, "instrumentsponge.com") ||
 shExpMatch(host, "int.akisinn.info") ||
-shExpMatch(host, "int.akisinn.me") ||
 shExpMatch(host, "int.akisinn.site") ||
 shExpMatch(host, "int.dewrain.life") ||
 shExpMatch(host, "int.dewrain.site") ||
@@ -22675,8 +22651,6 @@ shExpMatch(host, "int.dewrain.world") ||
 shExpMatch(host, "int.vaicore.site") ||
 shExpMatch(host, "int.vaicore.store") ||
 shExpMatch(host, "int.vlancaa.fun") ||
-shExpMatch(host, "int.vlancaa.site") ||
-shExpMatch(host, "integral-marketing.com") ||
 shExpMatch(host, "integration.richrelevance.com") ||
 shExpMatch(host, "intelli-direct.com") ||
 shExpMatch(host, "intelliads.com") ||
@@ -22940,7 +22914,6 @@ shExpMatch(host, "justtroll.it") ||
 shExpMatch(host, "justwebads.com") ||
 shExpMatch(host, "justwebcards.com") ||
 shExpMatch(host, "justwowjars.com") ||
-shExpMatch(host, "jybsb9oyss.com") ||
 shExpMatch(host, "k.iinfo.cz") ||
 shExpMatch(host, "k.streamrail.com") ||
 shExpMatch(host, "k54nw.pw") ||
@@ -23028,7 +23001,6 @@ shExpMatch(host, "kraken.rambler.ru") ||
 shExpMatch(host, "krater.iprom.net") ||
 shExpMatch(host, "kreatemore.com") ||
 shExpMatch(host, "krs.ymxpb.com") ||
-shExpMatch(host, "krt.asycxtz.cn") ||
 shExpMatch(host, "krutilka.net") ||
 shExpMatch(host, "krxd.net") ||
 shExpMatch(host, "kt-g.de") ||
@@ -23155,7 +23127,6 @@ shExpMatch(host, "lftracker.leadfeeder.com") ||
 shExpMatch(host, "lg-release-tracking-8080.gcld-line.com") ||
 shExpMatch(host, "lg.smardroid.com") ||
 shExpMatch(host, "lgsmartad.com") ||
-shExpMatch(host, "lgvlbd.icu") ||
 shExpMatch(host, "li.alibris.com") ||
 shExpMatch(host, "li.azstarnet.com") ||
 shExpMatch(host, "li.dailycaller.com") ||
@@ -23185,6 +23156,7 @@ shExpMatch(host, "liftoff.io") ||
 shExpMatch(host, "ligatus.com") ||
 shExpMatch(host, "ligatus.de") ||
 shExpMatch(host, "lightcushion.com") ||
+shExpMatch(host, "lighteatery.com") ||
 shExpMatch(host, "lightenafterthought.com") ||
 shExpMatch(host, "lightning.cnn.com") ||
 shExpMatch(host, "lightningcast.net") ||
@@ -23320,10 +23292,8 @@ shExpMatch(host, "log.apkomega.com") ||
 shExpMatch(host, "log.appbundledownload.com") ||
 shExpMatch(host, "log.avlyun.com") ||
 shExpMatch(host, "log.avlyun.sec.intl.miui.com") ||
-shExpMatch(host, "log.bloodsugars.live") ||
 shExpMatch(host, "log.btopenworld.com") ||
 shExpMatch(host, "log.calomeal.com") ||
-shExpMatch(host, "log.cleandesigner.live") ||
 shExpMatch(host, "log.cleanertoolboxonline.live") ||
 shExpMatch(host, "log.cleanerwish.live") ||
 shExpMatch(host, "log.cleansweepplu.com") ||
@@ -23384,7 +23354,6 @@ shExpMatch(host, "log.smartclearpro.com") ||
 shExpMatch(host, "log.snapdeal.com") ||
 shExpMatch(host, "log.snow.me") ||
 shExpMatch(host, "log.stickflow.xyz") ||
-shExpMatch(host, "log.suddenclean.com") ||
 shExpMatch(host, "log.sweepycleanplus.com") ||
 shExpMatch(host, "log.talkie-ai.com") ||
 shExpMatch(host, "log.tapatalk.com") ||
@@ -23429,6 +23398,7 @@ shExpMatch(host, "loggerx.com") ||
 shExpMatch(host, "logging.admicro.vn") ||
 shExpMatch(host, "logging.api.intuit.com") ||
 shExpMatch(host, "logging.fishsticksgames.com") ||
+shExpMatch(host, "logging.zozo.com") ||
 shExpMatch(host, "logic.anzuinfra.com") ||
 shExpMatch(host, "lognormal.net") ||
 shExpMatch(host, "logo.onlinewebstat.com") ||
@@ -23681,6 +23651,7 @@ shExpMatch(host, "matheranalytics.com") ||
 shExpMatch(host, "mathtag.com") ||
 shExpMatch(host, "mathtag.com.edgekey.net") ||
 shExpMatch(host, "maticooads.com") ||
+shExpMatch(host, "matk.temu.com") ||
 shExpMatch(host, "matomo.activate.cz") ||
 shExpMatch(host, "matomo.crossiety.app") ||
 shExpMatch(host, "matomo.podslink.net") ||
@@ -23692,7 +23663,6 @@ shExpMatch(host, "matteodallombra.net") ||
 shExpMatch(host, "mautic.com") ||
 shExpMatch(host, "max.i12.de") ||
 shExpMatch(host, "maxbounty.com") ||
-shExpMatch(host, "maxesads.ru") ||
 shExpMatch(host, "maximiser.net") ||
 shExpMatch(host, "maximumcash.com") ||
 shExpMatch(host, "maxonclick.com") ||
@@ -23739,6 +23709,7 @@ shExpMatch(host, "measuremap.com") ||
 shExpMatch(host, "measurementapi.com") ||
 shExpMatch(host, "meatydime.com") ||
 shExpMatch(host, "mebed.dm-event.net") ||
+shExpMatch(host, "med.heyzap.com") ||
 shExpMatch(host, "meddleplant.com") ||
 shExpMatch(host, "media-0.vpptechnologies.com") ||
 shExpMatch(host, "media-1.vpptechnologies.com") ||
@@ -24187,7 +24158,6 @@ shExpMatch(host, "moatpixel1.edgekey.net") ||
 shExpMatch(host, "mob2.bpt.apprevork.com") ||
 shExpMatch(host, "mob2.cactus-bp.com") ||
 shExpMatch(host, "mob2.healthapplines.com") ||
-shExpMatch(host, "mob2.healthtrackergroup.com") ||
 shExpMatch(host, "mob2.musicgostudio.com") ||
 shExpMatch(host, "mob2.mymusic2025.com") ||
 shExpMatch(host, "mob2.welltastic-app.com") ||
@@ -24255,6 +24225,7 @@ shExpMatch(host, "mobyt.com") ||
 shExpMatch(host, "mocean.mobi") ||
 shExpMatch(host, "moceanmobile.com") ||
 shExpMatch(host, "modbati.site") ||
+shExpMatch(host, "model-api.learnings.ai") ||
 shExpMatch(host, "modernpricing.com") ||
 shExpMatch(host, "modifyeyes.com") ||
 shExpMatch(host, "modularmental.com") ||
@@ -24298,6 +24269,7 @@ shExpMatch(host, "monsterpops.com") ||
 shExpMatch(host, "mookie1.com") ||
 shExpMatch(host, "mookie1.com.edgekey.net") ||
 shExpMatch(host, "moolahmedia.com") ||
+shExpMatch(host, "moonwager.com") ||
 shExpMatch(host, "moorshoes.com") ||
 shExpMatch(host, "mopub-win-us-east.bksn.se") ||
 shExpMatch(host, "mopub.com") ||
@@ -24355,7 +24327,6 @@ shExpMatch(host, "msg.simeji.me") ||
 shExpMatch(host, "msga.cupid.iqiyi.com") ||
 shExpMatch(host, "msgtag.com") ||
 shExpMatch(host, "msnads-wm9.fplive.net") ||
-shExpMatch(host, "mssdk-boot.cpacutapi.com") ||
 shExpMatch(host, "mssdk-va.byteoversea.com") ||
 shExpMatch(host, "mssdk.capcutapi.us") ||
 shExpMatch(host, "mstrlytcs.com") ||
@@ -24552,7 +24523,6 @@ shExpMatch(host, "net.salmonads.com") ||
 shExpMatch(host, "netaffiliation.com") ||
 shExpMatch(host, "netagent.cz") ||
 shExpMatch(host, "netapm.music.163.com") ||
-shExpMatch(host, "netavenir.com") ||
 shExpMatch(host, "netclickstats.com") ||
 shExpMatch(host, "netcommunities.com") ||
 shExpMatch(host, "netdirect.nl") ||
@@ -24757,6 +24727,7 @@ shExpMatch(host, "objecthero.com") ||
 shExpMatch(host, "obs.sd4823.spglobal.com") ||
 shExpMatch(host, "obscenesidewalk.com") ||
 shExpMatch(host, "observantice.com") ||
+shExpMatch(host, "obus-conf-in.heytapmobile.com") ||
 shExpMatch(host, "obus-in.dc.heytapmobile.com") ||
 shExpMatch(host, "oc.umeng.com") ||
 shExpMatch(host, "oceancloudhosts.com") ||
@@ -24790,7 +24761,6 @@ shExpMatch(host, "ogury.com") ||
 shExpMatch(host, "oiawh.top") ||
 shExpMatch(host, "oimg.nbcuni.com") ||
 shExpMatch(host, "ojrq.net") ||
-shExpMatch(host, "okloib88.com") ||
 shExpMatch(host, "oktrk.com") ||
 shExpMatch(host, "olaris.com.au") ||
 shExpMatch(host, "olc.yodo1api.com") ||
@@ -24981,6 +24951,7 @@ shExpMatch(host, "otherhalf.life") ||
 shExpMatch(host, "otherlevels.com") ||
 shExpMatch(host, "otherossettlement.com") ||
 shExpMatch(host, "otherprofit.com") ||
+shExpMatch(host, "otidapi.com") ||
 shExpMatch(host, "otracking.com") ||
 shExpMatch(host, "ots.optimize.webtrends.com") ||
 shExpMatch(host, "otto-images.developershed.com") ||
@@ -25313,7 +25284,6 @@ shExpMatch(host, "piquantprice.com") ||
 shExpMatch(host, "piquantstove.com") ||
 shExpMatch(host, "piquantvortex.com") ||
 shExpMatch(host, "piroquealcmene.com") ||
-shExpMatch(host, "pithyiwgz.top") ||
 shExpMatch(host, "piwik.cam-content.com") ||
 shExpMatch(host, "piwik.datawrapper.de") ||
 shExpMatch(host, "piwik.ientry.com") ||
@@ -25335,7 +25305,6 @@ shExpMatch(host, "pixel-a.basis.net") ||
 shExpMatch(host, "pixel-static.spotify.com") ||
 shExpMatch(host, "pixel.adacado.com") ||
 shExpMatch(host, "pixel.adcrowd.com") ||
-shExpMatch(host, "pixel.admobclick.com") ||
 shExpMatch(host, "pixel.adtelligent.com") ||
 shExpMatch(host, "pixel.captora.com") ||
 shExpMatch(host, "pixel.condenastdigital.com") ||
@@ -25535,7 +25504,6 @@ shExpMatch(host, "postimage.co") ||
 shExpMatch(host, "postitial.com") ||
 shExpMatch(host, "postmedia.demdex.net") ||
 shExpMatch(host, "postrelease.com") ||
-shExpMatch(host, "postut.cn") ||
 shExpMatch(host, "potatoinvention.com") ||
 shExpMatch(host, "potenza.cz") ||
 shExpMatch(host, "potsaglu.net") ||
@@ -26411,7 +26379,6 @@ shExpMatch(host, "ruthlessdegree.com") ||
 shExpMatch(host, "ruthlessmilk.com") ||
 shExpMatch(host, "ruthlessrobin.com") ||
 shExpMatch(host, "rutrk.org") ||
-shExpMatch(host, "ruuaqkw.com") ||
 shExpMatch(host, "rw-yieldmo-com-1673518954.ap-southeast-1.elb.amazonaws.com") ||
 shExpMatch(host, "rw-yieldmo-com-1857737650.us-west-2.elb.amazonaws.com") ||
 shExpMatch(host, "rythmxchange.com") ||
@@ -26436,6 +26403,7 @@ shExpMatch(host, "s.dmmew.com") ||
 shExpMatch(host, "s.hisp.in") ||
 shExpMatch(host, "s.idio.co") ||
 shExpMatch(host, "s.jpush.cn") ||
+shExpMatch(host, "s.onlinharshmadia.com") ||
 shExpMatch(host, "s.pixsrvcs.com") ||
 shExpMatch(host, "s.po.st") ||
 shExpMatch(host, "s.sharethis.com") ||
@@ -26662,7 +26630,6 @@ shExpMatch(host, "sdk.scopely.io") ||
 shExpMatch(host, "sdk.split.io") ||
 shExpMatch(host, "sdk.starbolt.io") ||
 shExpMatch(host, "sdk.stat.foreign.nearme.com.cn") ||
-shExpMatch(host, "sdk.stats-locations.com") ||
 shExpMatch(host, "sdk.streamrail.com") ||
 shExpMatch(host, "sdk.upush.co") ||
 shExpMatch(host, "sdk.viantsuite.com") ||
@@ -26680,7 +26647,6 @@ shExpMatch(host, "sdkconf.msstatic.com") ||
 shExpMatch(host, "sdkconfig.ad.india.xiaomi.com") ||
 shExpMatch(host, "sdkconfig.vrvm.com") ||
 shExpMatch(host, "sdkgw.us1.twilio.com") ||
-shExpMatch(host, "sdks.stats-locations.com") ||
 shExpMatch(host, "sdkuaservice.optimove.net") ||
 shExpMatch(host, "sdkv2.imaginationunwired.com") ||
 shExpMatch(host, "sds.livesegmentservice.com") ||
@@ -26904,6 +26870,7 @@ shExpMatch(host, "services.brid.tv") ||
 shExpMatch(host, "services.brightline.tv") ||
 shExpMatch(host, "services.hearstmags.com") ||
 shExpMatch(host, "serving-sys.com") ||
+shExpMatch(host, "session-replay.browser-intake-datadoghq.com") ||
 shExpMatch(host, "session.bugsnag.kindle.amazon.dev") ||
 shExpMatch(host, "sessioncam.com") ||
 shExpMatch(host, "sessionm.com") ||
@@ -26931,7 +26898,6 @@ shExpMatch(host, "sftrack.searchforce.net") ||
 shExpMatch(host, "sg-public-data-api.hoyoverse.com") ||
 shExpMatch(host, "sg.adserver.yahoo.com") ||
 shExpMatch(host, "sg.c.appier.net") ||
-shExpMatch(host, "sg.log.ulivetv.net") ||
 shExpMatch(host, "sgmedia.adspirit.net") ||
 shExpMatch(host, "sgsnssdk.com.edgekey.net") ||
 shExpMatch(host, "sh.creativcdn.net") ||
@@ -26961,7 +26927,6 @@ shExpMatch(host, "sharkskids.com") ||
 shExpMatch(host, "sharppatch.com") ||
 shExpMatch(host, "shauncvar.com") ||
 shExpMatch(host, "shd247.click") ||
-shExpMatch(host, "sheilaqeb.com") ||
 shExpMatch(host, "sher.index.hu") ||
 shExpMatch(host, "sherrypetersphoto.com") ||
 shExpMatch(host, "shesubscriptions.com") ||
@@ -27465,7 +27430,6 @@ shExpMatch(host, "startup.oupeng.com") ||
 shExpMatch(host, "startupsuriname.com") ||
 shExpMatch(host, "stat-analytics.mediavitrina.ru") ||
 shExpMatch(host, "stat-track.com") ||
-shExpMatch(host, "stat.apfgexfusion.com") ||
 shExpMatch(host, "stat.aport.ru") ||
 shExpMatch(host, "stat.appsgeyser.com") ||
 shExpMatch(host, "stat.cliche.se") ||
@@ -27942,6 +27906,7 @@ shExpMatch(host, "sync.sharethis.com") ||
 shExpMatch(host, "sync.technoratimedia.com") ||
 shExpMatch(host, "sync.viewdeos.com") ||
 shExpMatch(host, "sync1.intentiq.com") ||
+shExpMatch(host, "synctrack.io") ||
 shExpMatch(host, "syndication.cntrafficpro.com") ||
 shExpMatch(host, "syndication.jsadapi.com") ||
 shExpMatch(host, "syndication.trafficreps.com") ||
@@ -28064,7 +28029,6 @@ shExpMatch(host, "tailsweep.co.uk") ||
 shExpMatch(host, "tailsweep.com") ||
 shExpMatch(host, "tailsweep.se") ||
 shExpMatch(host, "tajs.qq.com") ||
-shExpMatch(host, "takethatad.com") ||
 shExpMatch(host, "takru.com") ||
 shExpMatch(host, "talentedsteel.com") ||
 shExpMatch(host, "talk.igexin.com") ||
@@ -28093,7 +28057,6 @@ shExpMatch(host, "tapjoy-com-lb-vpc-332546193.us-east-1.elb.amazonaws.com") ||
 shExpMatch(host, "tapjoy.com") ||
 shExpMatch(host, "tapjoy.net") ||
 shExpMatch(host, "tapjoyads.com") ||
-shExpMatch(host, "tapone.jp") ||
 shExpMatch(host, "tappx.com") ||
 shExpMatch(host, "tapresearch.com") ||
 shExpMatch(host, "tapsell.ir") ||
@@ -28358,7 +28321,6 @@ shExpMatch(host, "tiredthroat.com") ||
 shExpMatch(host, "tiresomethunder.com") ||
 shExpMatch(host, "tiscaliadv01.webtrekk.net") ||
 shExpMatch(host, "title.mximg.com") ||
-shExpMatch(host, "tiu6ij9yqn.com") ||
 shExpMatch(host, "tivan.naver.com") ||
 shExpMatch(host, "tizerclik.com") ||
 shExpMatch(host, "tizers.net") ||
@@ -28380,7 +28342,6 @@ shExpMatch(host, "tkqlhce.com") ||
 shExpMatch(host, "tkrecorder.aotter.net") ||
 shExpMatch(host, "tktracker.aotter.net") ||
 shExpMatch(host, "tls.dxsvr.com") ||
-shExpMatch(host, "tls.telemetry.swe.quicinc.com") ||
 shExpMatch(host, "tlvmedia.com") ||
 shExpMatch(host, "tm.br.de") ||
 shExpMatch(host, "tm.tradetracker.net") ||
@@ -28418,7 +28379,6 @@ shExpMatch(host, "tom.allyes.com") ||
 shExpMatch(host, "tompriki.gr") ||
 shExpMatch(host, "tomtaylorinsurance.com") ||
 shExpMatch(host, "tonefuse.com") ||
-shExpMatch(host, "tongqing2015.com") ||
 shExpMatch(host, "toolcapital.com") ||
 shExpMatch(host, "toolce.cn") ||
 shExpMatch(host, "toolforthought.com") ||
@@ -28641,6 +28601,7 @@ shExpMatch(host, "tracker.freecharge.in") ||
 shExpMatch(host, "tracker.gtarcade.com") ||
 shExpMatch(host, "tracker.icerocket.com") ||
 shExpMatch(host, "tracker.leadenhancer.com") ||
+shExpMatch(host, "tracker.metricool.com") ||
 shExpMatch(host, "tracker.mmdlv.it") ||
 shExpMatch(host, "tracker.mozo.com.au") ||
 shExpMatch(host, "tracker.nbcuas.com") ||
@@ -28652,10 +28613,8 @@ shExpMatch(host, "tracker.squidanalytics.com") ||
 shExpMatch(host, "tracker.srta.spectrum.com") ||
 shExpMatch(host, "tracker.str-nrg.com") ||
 shExpMatch(host, "tracker.tianmu.mobi") ||
-shExpMatch(host, "tracker.ulivetv.net") ||
 shExpMatch(host, "tracker.winudf.com") ||
 shExpMatch(host, "tracker.wordstream.com") ||
-shExpMatch(host, "trackernew.ulivetv.net") ||
 shExpMatch(host, "trackers.fubo.tv") ||
 shExpMatch(host, "trackers.voodoo-analytics.io") ||
 shExpMatch(host, "trackersdk.bdash-cloud.com") ||
@@ -28692,6 +28651,7 @@ shExpMatch(host, "tracking.cybertips.uk") ||
 shExpMatch(host, "tracking.directservices.it") ||
 shExpMatch(host, "tracking.dsmmadvantage.com") ||
 shExpMatch(host, "tracking.dtiserv2.com") ||
+shExpMatch(host, "tracking.effinity.fr") ||
 shExpMatch(host, "tracking.epicgames.com") ||
 shExpMatch(host, "tracking.everydayhealth.com") ||
 shExpMatch(host, "tracking.fanbridge.com") ||
@@ -29032,7 +28992,6 @@ shExpMatch(host, "umeng.co") ||
 shExpMatch(host, "umengacs.m.taobao.com") ||
 shExpMatch(host, "umengcloud.com") ||
 shExpMatch(host, "umengjmacs.m.taobao.com") ||
-shExpMatch(host, "umphek.com") ||
 shExpMatch(host, "umtrack.com") ||
 shExpMatch(host, "unablehope.com") ||
 shExpMatch(host, "unaccountablecreator.com") ||
@@ -29048,10 +29007,10 @@ shExpMatch(host, "undertonenetworks.com") ||
 shExpMatch(host, "unequalbrake.com") ||
 shExpMatch(host, "unequaltrail.com") ||
 shExpMatch(host, "unicontainers.com") ||
-shExpMatch(host, "unicume.com") ||
 shExpMatch(host, "unid.go.com") ||
 shExpMatch(host, "unidentifiedanalytics.web.app") ||
 shExpMatch(host, "unifyaddition.com") ||
+shExpMatch(host, "unifybots.com") ||
 shExpMatch(host, "unigraphix.co") ||
 shExpMatch(host, "unimhk.com") ||
 shExpMatch(host, "unintentionallyintent.com") ||
@@ -29083,7 +29042,6 @@ shExpMatch(host, "unwrittenspot.com") ||
 shExpMatch(host, "uop.umeng.com") ||
 shExpMatch(host, "up-hl.3g.qq.com") ||
 shExpMatch(host, "up.nytimes.com") ||
-shExpMatch(host, "up.ousabq.tech") ||
 shExpMatch(host, "upalytics.com") ||
 shExpMatch(host, "upc.zztfly.com") ||
 shExpMatch(host, "update-java.kit.net") ||
@@ -29135,7 +29093,6 @@ shExpMatch(host, "usapromotravel.com") ||
 shExpMatch(host, "uscfootball.us") ||
 shExpMatch(host, "usdiagnosis.icocofun.com") ||
 shExpMatch(host, "use-cr.svr-algorix.com") ||
-shExpMatch(host, "use-trk.monetune.com") ||
 shExpMatch(host, "use.convertglobal.com") ||
 shExpMatch(host, "usedexample.com") ||
 shExpMatch(host, "usefomo.com") ||
@@ -29163,7 +29120,6 @@ shExpMatch(host, "utrack.hexun.com") ||
 shExpMatch(host, "uttermosthobbies.com") ||
 shExpMatch(host, "uu.domainforlite.com") ||
 shExpMatch(host, "uu8002.club") ||
-shExpMatch(host, "uydeqs9.xyz") ||
 shExpMatch(host, "v-collector.dp.aws.charter.com") ||
 shExpMatch(host, "v-links.net") ||
 shExpMatch(host, "v.bsvideos.com") ||
@@ -29183,7 +29139,6 @@ shExpMatch(host, "v2.yieldlove-ad-serving.net") ||
 shExpMatch(host, "v5.chinoc.net") ||
 shExpMatch(host, "v6analytics.htmedia.in.edgekey.net") ||
 shExpMatch(host, "v8.analytics.pinsightmedia.com") ||
-shExpMatch(host, "v8b9c0x1z2.sai7348.xyz") ||
 shExpMatch(host, "vads.net.vn") ||
 shExpMatch(host, "vaicore.xyz") ||
 shExpMatch(host, "valerie.forbes.com") ||
@@ -29332,7 +29287,6 @@ shExpMatch(host, "vmn.net") ||
 shExpMatch(host, "vmweb.net") ||
 shExpMatch(host, "vnb77.com") ||
 shExpMatch(host, "vnet.cn") ||
-shExpMatch(host, "vniddlg.xyz") ||
 shExpMatch(host, "vntsm.com") ||
 shExpMatch(host, "vnumedia01.webtrekk.net") ||
 shExpMatch(host, "vod-mplayer.sooplive.com") ||
@@ -29657,7 +29611,6 @@ shExpMatch(host, "wtaccesscontrol.com") ||
 shExpMatch(host, "wtgqhq.icu") ||
 shExpMatch(host, "wtlive.com") ||
 shExpMatch(host, "wtp101.com") ||
-shExpMatch(host, "wtraff.com") ||
 shExpMatch(host, "wtsdc.worldnow.com") ||
 shExpMatch(host, "wtvertnet.com") ||
 shExpMatch(host, "wugroansaghadry.com") ||
@@ -29875,7 +29828,6 @@ shExpMatch(host, "ysdk.qq.com") ||
 shExpMatch(host, "ytdownloader.com") ||
 shExpMatch(host, "ythingy.com") ||
 shExpMatch(host, "ytwrf4a.win") ||
-shExpMatch(host, "yuhuads.com") ||
 shExpMatch(host, "yuilop.com") ||
 shExpMatch(host, "yukongoldextremeapp.com") ||
 shExpMatch(host, "yum.mom") ||
